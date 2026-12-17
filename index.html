@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Krishna Kanth Negalla, Salesforce Technical Lead</title>
+<meta name="description" content="Krishna Kanth Negalla, Salesforce technical lead and senior developer with 10 years on Salesforce across Sales Cloud, Service Cloud, OmniStudio, CPQ, Data Cloud and Agentforce.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#eef2f4);--soft:light-dark(#4a5560,#a9b7c0);
+--red:light-dark(#e3120b,#ff5a4f);--slate:light-dark(#2e6f8e,#7fb6d1);--panel:light-dark(#e3ecf0,#182730);
+--rule:light-dark(#cfdbe1,#2a3d49);--card:light-dark(#ffffff,#132029)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:12px}
+h3{font-size:21px}
+p{margin:0 0 12px}
+a{color:var(--slate)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:4px}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--soft);max-width:64ch;font-size:17px}
+.alt{background:var(--panel)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px)}
+.tab{background:var(--red);color:#fff;font:700 15px/1 "Source Serif 4",Georgia,serif;padding:10px 12px;text-decoration:none;flex:none}
+.links{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+.links a{flex:none;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;padding:12px 10px;border-radius:6px}
+.links a:hover{background:var(--panel)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(38px,6vw,64px);margin-bottom:14px}
+.role{font-size:clamp(18px,2.2vw,22px);font-weight:600;color:var(--slate);margin-bottom:16px}
+.where{color:var(--soft);font-size:15px;margin-bottom:24px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.main{background:var(--red);border-color:var(--red);color:#fff}
+.map{width:100%;height:auto;display:block}
+.map text{font:600 13px Inter,system-ui,sans-serif;fill:var(--ink)}
+.map .hubt{font:700 16px "Source Serif 4",Georgia,serif;fill:#fff}
+
+/* figures */
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:2px solid var(--ink);margin-top:32px}
+.fig{padding:18px 16px 4px 0;border-right:1px solid var(--rule)}
+.fig:last-child{border-right:0}
+.fig b{display:block;font:700 clamp(34px,5vw,52px)/1 "Source Serif 4",Georgia,serif;color:var(--red)}
+.fig span{color:var(--soft);font-size:15px}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,4vw,56px)}
+.about ul{margin:0;padding-left:20px}
+.about li{margin-bottom:10px}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px;margin-top:28px}
+.sk{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:20px}
+.sk h3{margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--panel);border-radius:999px;padding:5px 12px;font-size:14px}
+.alt .chips span{background:var(--bg)}
+
+/* timeline */
+.span{position:relative;height:44px;margin:28px 0 8px;border-bottom:2px solid var(--ink)}
+.span i{position:absolute;bottom:-1px;height:14px;background:var(--slate);border-radius:3px 3px 0 0;opacity:.85}
+.span i.sf{background:var(--red);opacity:1}
+.yrs{display:flex;justify-content:space-between;color:var(--soft);font-size:13px;margin-bottom:8px}
+.key{display:flex;flex-wrap:wrap;gap:18px;color:var(--soft);font-size:14px;margin-bottom:28px}
+.key s{display:inline-block;width:14px;height:10px;text-decoration:none;margin-right:6px;border-radius:2px;vertical-align:middle}
+.jobs{list-style:none;margin:0;padding:0}
+.job{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:24px;padding:24px 0;border-top:1px solid var(--rule)}
+.job .when{font-weight:600}
+.job .where2{color:var(--soft);font-size:14px}
+.job h3{margin-bottom:4px}
+.job .co{color:var(--slate);font-weight:600;margin-bottom:10px}
+.job ul{margin:0;padding-left:20px}
+.job li{margin-bottom:6px}
+
+/* projects */
+.projs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:28px}
+.pj{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:22px;display:flex;flex-direction:column}
+.pj .tag{color:var(--red);font-weight:600;font-size:14px;margin-bottom:6px}
+.pj h3{margin-bottom:10px}
+.pj p{color:var(--soft);font-size:15px}
+.pj .st{margin-top:auto;padding-top:8px;font-size:13px;color:var(--slate);font-weight:600}
+
+/* certs */
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:28px}
+.ct{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px}
+.ct svg{flex:none}
+.ct b{display:block;font-weight:600}
+.ct span{color:var(--soft);font-size:14px}
+.edu{margin-top:36px;padding-top:24px;border-top:2px solid var(--ink);display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:24px}
+
+/* contact */
+.contact{background:var(--slate);color:#fff}
+:root[data-theme=dark] .contact{background:#16384a}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .contact{background:#16384a}}
+.contact h2{color:#fff}
+.contact p{color:#e8f1f5;max-width:60ch}
+.contact .btn{border-color:#fff;color:#fff}
+.contact .btn.main{background:#fff;color:#16384a;border-color:#fff}
+.mailtxt{margin-top:18px;font-size:15px;color:#e8f1f5}
+footer{padding:20px max(5vw,16px);color:var(--soft);font-size:14px;border-top:1px solid var(--rule)}
+
+@media(max-width:860px){
+.hero,.about{grid-template-columns:minmax(0,1fr)}
+.map{max-width:560px;margin:0 auto}
+.figs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fig:nth-child(2){border-right:0}
+.job,.edu{grid-template-columns:minmax(0,1fr);gap:8px}
+}
+</style>
+</head>
+<body>
+
+<nav aria-label="Sections">
+ <div class="wrap">
+  <a class="tab" href="#top">KN</a>
+  <div class="links">
+   <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a><a href="marketing-cloud/">Marketing Cloud portfolio</a>
+  </div>
+ </div>
+</nav>
+
+<header class="band" id="top">
+ <div class="wrap">
+  <div class="hero">
+   <div>
+    <h1>Krishna Kanth Negalla</h1>
+    <p class="role">Salesforce Technical Lead and Senior Developer</p>
+    <p class="lead">I design and build Salesforce solutions across Sales Cloud, Service Cloud, OmniStudio, CPQ, Financial Services Cloud, Data Cloud and Agentforce, working directly with business teams from the first requirement session to go-live.</p>
+    <p class="where">Based in Plano, Texas. Open to travel and relocation.</p>
+    <div class="btns">
+     <a class="btn main" href="https://www.linkedin.com/in/krishna-kanth-n-9b7a15139" target="_blank" rel="noopener">View LinkedIn</a>
+     <a class="btn" href="#projects">See my work</a>
+     <a class="btn" href="marketing-cloud/">Marketing Cloud and Agentforce portfolio</a>
+    </div>
+   </div>
+   <svg class="map" viewBox="0 0 520 440" role="img" aria-label="A map of the Salesforce clouds Krishna works with, connected to one platform">
+    <defs>
+     <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff3b2f"/><stop offset="1" stop-color="#c40e08"/></linearGradient>
+     <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--card)"/><stop offset="1" stop-color="var(--panel)"/></linearGradient>
+    </defs>
+    <rect x="0" y="0" width="520" height="440" rx="20" fill="var(--panel)"/>
+    <g stroke="var(--rule)" stroke-width="1">
+     <path d="M40 60H480M40 130H480M40 200H480M40 270H480M40 340H480M40 410H480" opacity=".7"/>
+    </g>
+    <g id="links" stroke="var(--slate)" stroke-width="3" fill="none" stroke-linecap="round"></g>
+    <ellipse cx="262" cy="248" rx="86" ry="18" fill="#000" opacity=".12"/>
+    <circle cx="260" cy="220" r="72" fill="url(#g1)"/>
+    <path d="M206 180a72 72 0 0 1 108 -6" stroke="#ff8a82" stroke-width="5" fill="none" stroke-linecap="round" opacity=".8"/>
+    <text class="hubt" x="260" y="215" text-anchor="middle">Salesforce</text>
+    <text class="hubt" x="260" y="236" text-anchor="middle">platform</text>
+    <g id="nodes"></g>
+   </svg>
+  </div>
+  <div class="figs">
+   <div class="fig"><b>14</b><span>years in IT, nearly</span></div>
+   <div class="fig"><b>10</b><span>years building on Salesforce</span></div>
+   <div class="fig"><b>7</b><span>Salesforce certifications</span></div>
+   <div class="fig"><b>9</b><span>Salesforce clouds and products</span></div>
+  </div>
+ </div>
+</header>
+
+<section class="band alt" id="about">
+ <div class="wrap about">
+  <div>
+   <h2>Business needs, turned into working Salesforce</h2>
+   <p class="lead">I work in client-facing roles where I run requirement sessions, present designs to business and technical audiences, and stay with the solution through testing, training and support.</p>
+  </div>
+  <ul>
+   <li>Build with Apex, Lightning Web Components, Aura, Visualforce, SOQL and Flows, on a solid grasp of Salesforce architecture, security, data modeling and automation.</li>
+   <li>Lead integrations with REST and SOAP APIs, MuleSoft, Platform Events and Change Data Capture for real-time, batch and event-driven flows.</li>
+   <li>Drive data migrations and release cycles with Salesforce DX, Git and Copado CI/CD pipelines.</li>
+   <li>Write unit tests, debug production issues, train end users and support teams after go-live, in agile teams using Jira and Confluence.</li>
+  </ul>
+ </div>
+</section>
+
+<section class="band" id="skills">
+ <div class="wrap">
+  <h2>Skills</h2>
+  <p class="lead">The tools and platforms I use day to day.</p>
+  <div class="skills" id="skillList"></div>
+ </div>
+</section>
+
+<section class="band alt" id="experience">
+ <div class="wrap">
+  <h2>Experience</h2>
+  <p class="lead">From email marketing and Salesforce administration to technical lead on enterprise programs.</p>
+  <div class="span" id="span" aria-hidden="true"></div>
+  <div class="yrs" aria-hidden="true"><span>2013</span><span>2016</span><span>2019</span><span>2022</span><span>2026</span></div>
+  <div class="key" aria-hidden="true"><span><s style="background:var(--red)"></s>Salesforce development and consulting</span><span><s style="background:var(--slate)"></s>Marketing technology and admin</span></div>
+  <ol class="jobs" id="jobList"></ol>
+ </div>
+</section>
+
+<section class="band" id="projects">
+ <div class="wrap">
+  <h2>Key projects</h2>
+  <p class="lead">A few pieces of work I led or built.</p>
+  <div class="projs" id="projList"></div>
+ </div>
+</section>
+
+<section class="band alt" id="certifications">
+ <div class="wrap">
+  <h2>Certifications</h2>
+  <div class="certs" id="certList"></div>
+  <div class="edu">
+   <div><h3>Education</h3></div>
+   <div>Bachelor's in Information Technology<br><span style="color:var(--soft)">Jawaharlal Nehru Technological University (JNTU), India</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="band contact" id="contact">
+ <div class="wrap">
+  <h2>Let's talk about your Salesforce work</h2>
+  <p>I'm available for Salesforce developer, technical lead and consulting roles. The quickest way to reach me is by email or LinkedIn.</p>
+  <div class="btns" style="margin-top:20px">
+   <a class="btn main" href="mailto:negalla.krishna@gmail.com">Email me</a>
+   <a class="btn" href="https://www.linkedin.com/in/krishna-kanth-n-9b7a15139" target="_blank" rel="noopener">Connect on LinkedIn</a>
+  </div>
+  <p class="mailtxt">negalla.krishna@gmail.com</p>
+ </div>
+</section>
+
+<footer><div class="wrap">Krishna Kanth Negalla, Salesforce Technical Lead</div></footer>
+
+<script>
+{
+const clouds=[["Sales Cloud",90,70],["Service Cloud",430,70],["Data Cloud",470,220],["Agentforce",430,370],["Financial Services",260,405],["OmniStudio",90,370],["CPQ",50,220],["Experience Cloud",260,48],["Marketing Cloud",150,150]];
+const L=document.getElementById('links'),N=document.getElementById('nodes');
+L.innerHTML=clouds.map(([t,x,y])=>`<path d="M260 220 Q ${(260+x)/2} ${y<220?220:(220+y)/2} ${x} ${y}"/>`).join('');
+N.innerHTML=clouds.map(([t,x,y])=>{const w=t.length*7.6+26;return `<g><rect x="${x-w/2+3}" y="${y-15}" width="${w}" height="34" rx="17" fill="#000" opacity=".1"/><rect x="${x-w/2}" y="${y-18}" width="${w}" height="34" rx="17" fill="url(#g2)" stroke="var(--slate)" stroke-width="2"/><circle cx="${x-w/2+14}" cy="${y-1}" r="4" fill="var(--red)"/><text x="${x+5}" y="${y+4}" text-anchor="middle">${t}</text></g>`}).join('');
+
+const skills=[
+["Development",["Apex","Triggers and handler framework","Batch, Queueable, Schedulable","Lightning Web Components","Aura","Visualforce","JavaScript","SOQL","SOSL","Flows"]],
+["Platforms",["Sales Cloud","Service Cloud","OmniStudio","Salesforce CPQ","Experience Cloud","Financial Services Cloud","Data Cloud (Data 360)","Agentforce","Marketing Cloud"]],
+["Integration",["REST APIs","SOAP APIs","MuleSoft","Platform Events","Change Data Capture","Named Credentials","OAuth 2.0"]],
+["Tools and delivery",["Salesforce DX","Salesforce CLI","Git","GitHub","Copado","CI/CD pipelines","VS Code","Jira","Confluence"]],
+["Testing",["Apex test classes","Test data factories","HttpCalloutMock","Jest for LWC","Debug Logs"]],
+["Data",["Data migration","Mapping and transformation","Validation and reconciliation","Data Loader","Bulk API"]]];
+document.getElementById('skillList').innerHTML=skills.map(([h,l])=>`<div class="sk"><h3>${h}</h3><div class="chips">${l.map(s=>`<span>${s}</span>`).join('')}</div></div>`).join('');
+
+// start, end as decimal years; sf=Salesforce-focused
+const jobs=[
+["Apr 2026 to present","Remote","Technical Lead","Genpact",2026.25,2026.95,1,["Technical lead and consultant on Sales Cloud and Service Cloud for a staffing and workforce solutions client.","Built a Service Console LWC that shows a candidate's open cases and placements in one view.","Replaced legacy Aura components and a Visualforce page with LWC, and built REST integrations using Named Credentials and OAuth with retry logic."]],
+["Oct 2025 to Apr 2026","Texas","Salesforce Consultant","AT&T",2025.75,2026.25,1,["Consultant and developer on Sales Cloud and Service Cloud for an enterprise program serving millions of customers.","Built case management, Omni-Channel routing and Knowledge changes, plus a Platform Events pipeline to downstream systems through MuleSoft.","Managed releases through Copado and GitHub and led code reviews in a SAFe release train."]],
+["2023 to 2025","London, UK and Plano, TX","MarTech Tech Lead","U.S. Bank (Elavon)",2023,2025.75,1,["Technical lead for merchant services across Sales Cloud, Service Cloud, OmniStudio, CPQ, Financial Services Cloud and Experience Cloud.","Led onshore and offshore developers through design and code reviews, and owned releases with Copado and Git.","Designed field-level security, permission set groups and sharing rules to meet banking privacy and audit rules."]],
+["Jul 2022 to Oct 2022","Reading, UK","Senior Salesforce Developer","CRMT Digital",2022.5,2022.8,1,["Built Sales Cloud and Service Cloud features with Apex, LWC and Flow, including consent handling for a pharmaceutical client.","Migrated a client from HubSpot to Salesforce and ran the cutover weekend."]],
+["Mar 2022 to Jun 2022","London, UK","Marketing Automation Specialist","Spot by NetApp",2022.15,2022.45,0,["Owned the HubSpot to Salesforce sync, fixed sync errors and set up duplicate and matching rules."]],
+["Oct 2020 to Dec 2021","Bengaluru, India","Senior Consultant, Salesforce","Ciber India",2020.75,2021.95,1,["Built member services case management for a health and wellness insurer with Apex, LWC, Aura, Visualforce and Flows.","Built REST and SOAP integrations with policy and rewards systems, and Veeva CRM customizations for a life sciences client."]],
+["Aug 2018 to Oct 2020","Bangalore, India","Email Marketing Specialist","Mercedes-Benz Research and Development India",2018.6,2020.75,0,["Handled Salesforce configuration, including profiles, roles, page layouts and record types, alongside email automation."]],
+["Apr 2017 to Aug 2018","Bengaluru, India","Email Analyst 2","Epsilon",2017.25,2018.6,0,["Moved client campaigns from Mailchimp to Marketing Cloud, with data validation and QA documentation."]],
+["Sep 2016 to Mar 2017","Bengaluru, India","Email Marketing Specialist","IG",2016.7,2017.2,0,["Supported Salesforce administration with Data Loader, validation rules, roles, profiles and reports."]],
+["Jul 2013 to Sep 2016","Bengaluru, India","Associate","Flatchat",2013.5,2016.7,0,["Built HTML email templates and handled customer support."]]];
+const a=2013,z=2027;
+document.getElementById('span').innerHTML=jobs.map(j=>`<i class="${j[6]?'sf':''}" style="left:${(j[4]-a)/(z-a)*100}%;width:${Math.max(.6,(j[5]-j[4])/(z-a)*100)}%" title="${j[3]}"></i>`).join('');
+document.getElementById('jobList').innerHTML=jobs.map(([w,loc,t,c,,,,b])=>`<li class="job"><div><div class="when">${w}</div><div class="where2">${loc}</div></div><div><h3>${t}</h3><div class="co">${c}</div><ul>${b.map(x=>`<li>${x}</li>`).join('')}</ul></div></li>`).join('');
+
+const projs=[
+["OmniStudio","Guided merchant onboarding","Built OmniScripts, FlexCards, Integration Procedures and DataRaptors so service agents could finish multi-step onboarding and service requests from one guided screen.","U.S. Bank (Elavon)"],
+["Salesforce CPQ","Merchant pricing and quotes","Configured product bundles, price rules, discount schedules and quote templates, and built Apex to sync approved quotes to the billing system.","U.S. Bank (Elavon)"],
+["Data migration","Legacy CRM to Salesforce","Moved merchant accounts, contacts and open cases with field mapping, deduplication rules, validation loads in a full-copy sandbox and a planned cutover.","U.S. Bank (Elavon)"],
+["Event-driven integration","Customer notifications pipeline","Apex and record-triggered Flows published Platform Events on case changes, MuleSoft carried them downstream, and Batch Apex reprocessed failures overnight.","AT&T"],
+["Experience Cloud","Merchant self-service portal","Built a merchant portal with custom LWC components, sharing sets and guest user security, backed by real-time payment and billing integrations.","U.S. Bank (Elavon)"],
+["Service Cloud and LWC","One view of every candidate","A Service Console component showing a candidate's open cases and placements together, alongside new case routing, escalation and email-to-case.","Genpact"]];
+document.getElementById('projList').innerHTML=projs.map(([g,t,d,c])=>`<article class="pj"><div class="tag">${g}</div><h3>${t}</h3><p>${d}</p><div class="st">${c}</div></article>`).join('');
+
+const badge=`<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="18" r="14" fill="var(--red)"/><path d="M13 30l-3 8 6-3 4 4 0-8M27 30l3 8-6-3-4 4" fill="var(--slate)"/><path d="M14 18l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const certs=[["Platform Developer I","Salesforce"],["Platform App Builder","Salesforce"],["Agentforce Specialist","Salesforce"],["Data Cloud (Data 360) Consultant","Salesforce"],["AI Associate","Salesforce"],["Marketing Cloud Engagement Developer","Salesforce"],["Marketing Cloud Email Specialist","Salesforce"],["AI Fluency: Framework and Foundations","Claude Academy (Anthropic), 2026"],["Claude Code 101","Claude Academy (Anthropic), 2026"]];
+document.getElementById('certList').innerHTML=certs.map(([t,b])=>`<div class="ct">${badge}<div><b>${t}</b><span>${b}</span></div></div>`).join('');
+}
+</script>
+</body>
+</html>
