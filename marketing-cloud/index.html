@@ -98,7 +98,7 @@ header.nav.scrolled .bar{background:rgba(29,19,12,.95);box-shadow:0 10px 30px -1
 .badge strong{display:block;font-size:.9rem;line-height:1.2}
 .badge small{color:var(--muted);font-size:.75rem}
 .bd1{left:-10px;top:-10px;--c:var(--teal)}
-.bd2{right:-10px;bottom:30px;--c:var(--orange-d);animation-delay:-2.5s}
+.bd2{left:-10px;bottom:0;--c:var(--orange-d);animation-delay:-2.5s}
 @keyframes hover{50%{transform:translateY(-12px)}}
 
 .marquee{background:var(--amber);color:var(--night);padding:18px 0;overflow:hidden;transform:rotate(-1.5deg);margin:-34px -10px 0;position:relative;z-index:3;box-shadow:0 14px 30px -18px rgba(0,0,0,.4)}
@@ -423,7 +423,7 @@ const stops=[
 ["Marketing Cloud","journeys and automations",470,420,"start",18,8],
 ["Marketing Cloud Next","Marketing Flows",600,240,"end",-18,4],
 ["Channels","email, SMS, push, calls, mail",640,100,"end",-18,-4],
-["Agentforce","agents on the same profile",470,300,"end",-18,-14]];
+["Agentforce","agents on the same profile",470,300,"end",-18,-30]];
 document.getElementById('stops').innerHTML=stops.map(([t,s,x,y,a,dx,dy],i)=>`<g><circle class="dot-pulse" cx="${x}" cy="${y}" r="14" fill="#f26a1b" opacity=".35" style="animation-delay:${i*.3}s"/><circle cx="${x}" cy="${y}" r="10" fill="#1d130c" stroke="#fff" stroke-width="3.5"/><circle cx="${x}" cy="${y}" r="4" fill="#ffb627"/><text class="t" x="${x+dx}" y="${y+dy}" text-anchor="${a}">${t}</text><text class="s" x="${x+dx}" y="${y+dy+17}" text-anchor="${a}">${s}</text></g>`).join('');
 
 const areas=[
